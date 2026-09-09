@@ -1,0 +1,9 @@
+{
+  "name": "qa-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scripts de teste automatizado usados nos projetos deste portfolio",
+  "dependencies": {
+    "jsdom": "^24.0.0"
+  }
+}
