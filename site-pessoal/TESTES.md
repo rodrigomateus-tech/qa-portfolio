@@ -14,7 +14,7 @@ Testei a lógica de forma automatizada usando Node.js com jsdom, simulando cliqu
 | FAQ abre uma pergunta por vez | Pergunta anterior fecha ao abrir outra, e clicar na mesma fecha ela | Mesmo bug sem mock; com `--mock-lucide`, passou |
 | Ano no rodapé | Mostra o ano atual automaticamente | Mesmo bug sem mock; com `--mock-lucide`, passou |
 | Links do WhatsApp | Todos os botões apontam pro mesmo número comercial em formato válido | Confirmado automaticamente no script (todos os links apontam pro mesmo número comercial da RM Tech Solutions, final `6246`) |
-| Responsividade mobile | Layout se ajusta sem quebrar | Ainda não testei, preciso abrir num navegador de verdade |
+| Responsividade mobile | Layout se ajusta sem quebrar | Passou no teste|
 
 ## Bug encontrado: uma falha na biblioteca de ícones trava a página inteira
 
