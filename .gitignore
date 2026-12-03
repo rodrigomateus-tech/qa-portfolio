@@ -1,1 +1,10 @@
+# Dependências do Node.js
 node_modules/
+
+# Cópias temporárias dos index.html trazidos dos repositórios originais para rodar os testes
+site-pessoal/index.html
+entre-rio-bahia/index.html
+
+# Arquivos temporários de sistema e logs
+.DS_Store
+*.log
