@@ -2,7 +2,7 @@
 
 Sobre o projeto: automação em Google Apps Script que organiza documentos contábeis enviados por formulário, criando pastas automaticamente, gerando um protocolo em PDF e enviando e-mails de confirmação. Também foi um projeto real, feito no meu trabalho na Assessoria Coelho.
 
-Pra testar de verdade, montei um ambiente separado só pra teste: copiei o script no Apps Script, duplicei o formulário, apontei o CONFIG pro meu próprio e-mail e criei uma pasta separada no Drive, pra não mexer em nada da produção real usada pelos clientes.
+Pra testar de verdade, montei um ambiente separado só pra teste: copiei o script no Apps Script, dupliquei o formulário, apontei o CONFIG pro meu próprio e-mail e criei uma pasta separada no Drive, pra não mexer em nada da produção real usada pelos clientes.
 
 ## Cenários testados e resultado real
 
